@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant Fan Hub | Reviews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>VALORANT HUB</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="agents.html">Agents</a></li>
+                <li><a href="weapons.html">Weapons</a></li>
+                <li><a href="reviews.html" class="active">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Ratings & Global Impact</h2>
+
+        <div class="review-stats">
+            <div class="stat-box">
+                <h3>9.0 / 10</h3>
+                <p>IGN Review Score</p>
+            </div>
+            <div class="stat-box">
+                <h3>Millions</h3>
+                <p>Active Daily Players</p>
+            </div>
+            <div class="stat-box">
+                <h3>Global Scene</h3>
+                <p>High Competitive Impact</p>
+            </div>
+        </div>
+
+        <section style="margin-bottom: 50px;">
+            <h3 style="margin-bottom: 20px; text-transform: uppercase;">Critic Reviews</h3>
+            <div class="review-item">
+                <div class="rating">★★★★★ 5/5</div>
+                <h4>"The Pinnacle of Tactical Shooters"</h4>
+                <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 5px;">- Competitive Gaming Weekly</p>
+                <p>Valorant perfectly balances high-stakes utility execution with raw mechanical aim accuracy. It remains the gold standard for tactical esports.</p>
+            </div>
+            <div class="review-item">
+                <div class="rating">★★★★☆ 4.5/5</div>
+                <h4>"Incredible Polish and Support"</h4>
+                <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 5px;">- Global Esports Network</p>
+                <p>Riot Games' commitment to anti-cheat hardware and server tick rates has revolutionized how developers support online communities.</p>
+            </div>
+        </section>
+
+        <section>
+            <h3 style="margin-bottom: 20px; text-transform: uppercase;">Submit Your Agent Review</h3>
+            <form action="#" method="POST" onsubmit="alert('Thank you for your review!'); return false;">
+                <div class="form-group">
+                    <label for="username">In-Game Name:</label>
+                    <input type="text" id="username" required placeholder="e.g., RadiantPlayer#NA1">
+                </div>
+                <div class="form-group">
+                    <label for="favorite-agent">Your Main Agent:</label>
+                    <select id="favorite-agent">
+                        <option value="jett">Jett</option>
+                        <option value="sage">Sage</option>
+                        <option value="omen">Omen</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="user-review">Review Comments:</label>
+                    <textarea id="user-review" rows="5" required placeholder="What do you think about the game balance?"></textarea>
+                </div>
+                <button type="submit" class="btn">Submit Review</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Valorant Hub Project.</p>
+    </footer>
+
+</body>
+</html>
